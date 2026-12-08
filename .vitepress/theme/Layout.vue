@@ -3,6 +3,7 @@ import DefaultTheme from 'vitepress/theme'
 import HostingBadge from './components/HostingBadge.vue'
 import SponsorBanner from './SponsorBanner.vue'
 import SponsorSlots from './SponsorSlots.vue'
+import { topSponsor } from './sponsors'
 
 const { Layout } = DefaultTheme
 </script>
@@ -10,13 +11,13 @@ const { Layout } = DefaultTheme
 <template>
     <Layout>
         <template #home-hero-before>
-            <SponsorBanner />
+            <SponsorBanner :sponsor="topSponsor" />
         </template>
         <template #doc-before>
-            <SponsorBanner />
+            <SponsorBanner :sponsor="topSponsor" />
         </template>
         <template #aside-outline-after>
-            <SponsorSlots :count="1" />
+            <SponsorSlots :max-slots="1" />
         </template>
         <template #layout-bottom>
             <div class="vp-footer-hosting">
