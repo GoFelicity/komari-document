@@ -17,7 +17,7 @@ const { Layout } = DefaultTheme
             <SponsorBanner :sponsor="topSponsor" />
         </template>
         <template #aside-outline-after>
-            <SponsorSlots :max-slots="1" />
+            <SponsorSlots :max-slots="2" />
         </template>
         <template #layout-bottom>
             <div class="vp-footer-hosting">
